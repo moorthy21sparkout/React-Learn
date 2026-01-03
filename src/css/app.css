@@ -1,0 +1,29 @@
+.Herder{
+    text-align: center;
+    color: red;
+}
+.slogan{
+    text-align: center;
+    color: rgb(128, 0, 0);
+}
+
+.student table {
+    border: 1px solid #ccc;
+    border-collapse: collapse;
+    width: 300px;
+    margin-bottom: 10 px;
+}
+
+.student td,
+.student th{
+    text-align:left ;
+    border: 1px solid #ccc;
+    padding: 5px 10px;
+}
+.student th{
+    width: 100px;
+}
+
+.bannerText {
+    color: rgb(255, 24, 16);
+}

@@ -1,0 +1,11 @@
+Babel is use the react -> the Babel convert to the JSX to the javascript.
+in React component if return only one child component.
+
+
+Angular
+
+Use -> class
+
+React 
+
+Use -> className
